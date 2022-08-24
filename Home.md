@@ -28,7 +28,7 @@ Wykonanie tego projektu bez wątpienia nauczyło mnie wielu nowych rzeczy. Pierw
 
 <img width="976" alt="grafexebad" src="https://user-images.githubusercontent.com/95620581/186386821-6871d5fc-917b-4386-9ccc-92469eb58a87.png">
 
-Co więcej  
+Co więcej w trakcie tworzenia programu, tworzyłem testy jednostkowe, które okazały się bardzo pomocne. Pozwalają jednym kliknięciem ominąć sporą część kodu w poszukiwaniu problemu.
 
 ### Czy projekt jest skończony? Czy coś jest do poprawy?
 Program działa zgodnie z założeniami, natomiast należałoby wykonać jeszcze parę poprawek i modyfikacji.
